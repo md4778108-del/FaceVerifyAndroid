@@ -1,0 +1,1 @@
+Place mobilefacenet.tflite in this folder (112x112 input, face embedding output), then rebuild.
